@@ -375,17 +375,24 @@ section {
     gap: 20px;
 }
 
+
 .about-monogram {
     min-height: 270px;
-    display: grid;
-    place-items: center;
+    height: 320px;
+    display: block;
     background: linear-gradient(135deg, #eaf3df, #d7e7c9);
     border-radius: 12px;
-    font-size: 85px;
-    font-weight: 800;
-    color: #668d3c;
-    letter-spacing: -8px;
+    overflow: hidden;
 }
+
+.about-monogram img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
 
 .about-mini-card {
     display: flex;
